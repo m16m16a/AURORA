@@ -246,7 +246,7 @@ const categoryEnglish={coffee:"Coffee",breakfast:"Breakfast",plates:"Light Plate
 const categoryNoteEnglish={coffee:"Roasted with care",breakfast:"Served fresh every morning",plates:"Made for sharing",sweets:"Freshly baked",burgers:"Made fresh, served hot",cold:"Cold and refreshing",hot:"Warm favourites",mojitos:"Freshly mixed",smoothies:"Blended fresh",milkshake:"Thick, creamy and chilled","iced-tea":"A refreshing tea selection"};
 const categoryNoteArabic={coffee:"قهوة محضّرة بعناية",breakfast:"يُقدّم طازجاً كل صباح",plates:"أطباق مناسبة للمشاركة",sweets:"مخبوزات طازجة",burgers:"يُحضّر طازجاً ويُقدّم ساخناً",cold:"مشروبات باردة ومنعشة",hot:"مشروبات دافئة",mojitos:"موهيتو طازج",smoothies:"سموذي محضّر طازجاً",milkshake:"ميلك شيك غني وكريمي","iced-tea":"تشكيلة من الشاي المنعش"};
 const categoryArabic={coffee:"القهوة",breakfast:"الإفطار",plates:"أطباق خفيفة",sweets:"المخبوزات والحلويات",burgers:"البرغر",cold:"المشروبات الباردة",hot:"المشروبات الساخنة",mojitos:"موهيتو",smoothies:"سموذي",milkshake:"ميلك شيك","iced-tea":"شاي بارد"};
-function moneyOMR(value){return value.toFixed(3)+" ر.ع."}
+function moneyOMR(value){return value.toFixed(3)+(currentLanguage==="en"?" OMR":" ر.ع")}
 function applyLanguage(){
  const en=currentLanguage==="en";
  document.documentElement.lang=en?"en":"ar";document.documentElement.dir=en?"ltr":"rtl";
